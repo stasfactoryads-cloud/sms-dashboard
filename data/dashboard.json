@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02T04:00:46+03:00",
-  "balance": 42492.74,
+  "updated_at": "2026-12-03T09:05:47+03:00",
+  "balance": 41830.13,
   "low_balance_threshold": 5000,
   "low_balance": false,
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "count": 0,
     "cost": 0.0
   },
@@ -14,7 +14,7 @@
   },
   "days": [
     {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "count": 0,
       "cost": 0.0
     }
