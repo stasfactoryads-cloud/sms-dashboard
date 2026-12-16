@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T04:50:32+03:00",
-  "balance": 35005.95,
+  "updated_at": "2026-12-16T19:38:03+03:00",
+  "balance": 34361.46,
   "low_balance_threshold": 5000,
   "low_balance": false,
   "today": {
@@ -22,7 +22,7 @@
   "pending_costs": 0,
   "account": {
     "daily_limit": "9000",
-    "used_today": 0,
+    "used_today": "19",
     "free_total": 5,
     "stoplist_count": 0
   }
